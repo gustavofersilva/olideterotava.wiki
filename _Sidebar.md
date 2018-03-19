@@ -2,7 +2,7 @@
 
 1. [Home](https://github.com/gustavofersilva/drfabioafernandes/wiki)
 
-2. [Tecnologias Utilizadas](https://github.com/gustavofersilva/drfabioafernandes/wiki/Tecnologias-utilizadas)
+2. [Tecnologias Utilizadas](https://github.com/gustavofersilva/olideterotava/wiki/Tecnologias-Utilizadas)
 
 3. Estudo do Prospecto
 
