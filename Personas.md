@@ -1,23 +1,56 @@
 # Estudo das Personas
 
-## Persona 1
+## Persona 
 
-Nome: Adão
+Tipo/Gênero: Mulheres 
 
-Tipo/Gênero: Homens maduros 
+Região: Pato Branco / Sudoeste do Paraná.
 
-Idade : 25 - 45
+Classe Social: A
 
-Região: Pato Branco / Sudoeste do Paraná e Oeste de Santa Catarina.
+Papéis sociais: Noivas / Mães.
 
-Classe Social: A / B / C+
+### Quais as dores? 
 
-Papéis sociais: Pai, Marido, Profissional, Filho, Conectado em redes sociais e esportista.
+*  Será que vai dar certo?
+*  Será que não vou passar vergonha ?
+*  Tem que ser melhor que da fulana.
+*  Quem é que pode resolver isso para mim?
+*  Tempo. 
+*  Tenho que cuidar de muitas coisas.
+*  Preciso garantir que tudo vai dar certo? 
 
-Quais as dores em relação a problemas médicos:  Qual médico escolhe?  Qual método (cirurgia invasiva , prótese)? Tenho dinheiro para pagar? Como escolher um médico?
 
-Objetivos: Não ter nenhum problema (desgaste de coluna , dor lombar) / Tratamento (seguro e rápido ) e acessível ao meu bolso.
+### Objetivos
 
-Desafios: Informações corretas (como evitar problemas) e encontrar um médico que confio e conheça.
+* Realizar um casamento perfeito, sem falhas.
+* Ser melhor que a fulana.
+* Todos elogiem.
+* Não me ocupe meu tempo.
+
+
+### Desafios
+
+* Quem resolver isso pra mim?
+* É garantido?
+* Onde posso encontrar?
+* Quais garantias do sucesso?
  
-Como podemos ajudar : Informação , Orientação, Educar, Protocolo de atendimento, Customer Relationshiop Management,  Conselho de medicina e relacionamento de relacionamentos personalizados.
+### Como podemos ajudar?
+
+* Publicar Conteúdo Relevante.
+* Demonstrar experiência / realizações.
+* Casos de insucesso / como resolver.
+* Principais pontos a focar em casamento.
+
+### Concorrência
+
+* Suzana Baggio
+* Renata Reis Assessoria e Cerimonial
+* Buquê de Noiva
+
+O que elas pesquisam no Google?
+
+* Cerimonialista
+* Como organizar uma festa de casamento?
+* Melhores festas de casamento
