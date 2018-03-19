@@ -12,4 +12,4 @@
 
 4. Arquitetura da Informação
 
-   4.1 [Estrutura de Navegação](https://github.com/gustavofersilva/drfabioafernandes/wiki/Estrutura)
+   4.1 [Estrutura de Navegação](https://github.com/gustavofersilva/olideterotava/wiki/Estrutura)
