@@ -6,7 +6,7 @@
 
 3. Estudo do Prospecto
 
-   3.1  [Personas](https://github.com/gustavofersilva/drfabioafernandes/wiki/Personas)
+   3.1  [Personas](https://github.com/gustavofersilva/olideterotava/wiki/Personas)
    
    3.2 [Palavras-Chave](https://github.com/gustavofersilva/drfabioafernandes/wiki/Palavras-Chave)
 
