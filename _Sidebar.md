@@ -1,15 +1,15 @@
 # Índice
 
-1. [Home](https://github.com/gustavofersilva/olideterotava/wiki)
+1. [Home](https://github.com/gustavofersilva/jupitersolar/wiki)
 
-2. [Tecnologias Utilizadas](https://github.com/gustavofersilva/olideterotava/wiki/Tecnologias-Utilizadas)
+2. [Tecnologias Utilizadas](https://github.com/gustavofersilva/jupitersolar/wiki/Tecnologias-Utilizadas)
 
 3. Estudo do Prospecto
 
-   3.1  [Personas](https://github.com/gustavofersilva/olideterotava/wiki/Personas)
+   3.1  [Personas](https://github.com/gustavofersilva/jupitersolar/wiki/Personas)
    
-   3.2 [Palavras-Chave](https://github.com/gustavofersilva/olideterotava/wiki/Palavras-Chave)
+   3.2 [Palavras-Chave](https://github.com/gustavofersilva/jupitersolar/wiki/Palavras-Chave)
 
 4. Arquitetura da Informação
 
-   4.1 [Estrutura de Navegação](https://github.com/gustavofersilva/olideterotava/wiki/Estrutura)
+   4.1 [Estrutura de Navegação](https://github.com/gustavofersilva/jupitersolar/wiki/Estrutura)
